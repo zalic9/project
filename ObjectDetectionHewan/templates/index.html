@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Deteksi Hewan</title>
+
+    <!-- HUBUNGKAN CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🐾 Web Deteksi Hewan</h1>
+        <p>Sistem pendeteksi hewan realtime berbasis YOLO dan OpenCV</p>
+
+        <button onclick="mulaiDeteksi()">▶ Mulai Deteksi</button>
+
+        <div class="video-box" id="videoBox">
+            <img id="video" src="">
+        </div>
+
+        <footer>
+            © 2026 · Deteksi Hewan Berbasis Web
+        </footer>
+    </div>
+
+    <script>
+        function mulaiDeteksi() {
+            const video = document.getElementById("video");
+            const box = document.getElementById("videoBox");
+
+            video.src = "/video";
+            box.style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
